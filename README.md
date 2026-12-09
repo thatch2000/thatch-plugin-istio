@@ -1,6 +1,6 @@
 # Istio for Thatch
 
-A plugin for [Thatch](https://github.com/MalteJ/thatch), the desktop app for
+A plugin for [Thatch](https://github.com/thatch2000/thatch), the desktop app for
 Kubernetes: Istio as you work with it every day, in a perspective of its own,
 and in the Kubernetes perspective where your namespaces and workloads are.
 

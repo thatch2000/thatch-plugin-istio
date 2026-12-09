@@ -5,8 +5,8 @@
   "version": "0.1.0",
   "publisher": "maltej",
   "description": "Istio as you work with it every day, in a perspective of its own: the mesh at a glance, a validation like istioctl analyze with fixes, what happens to a request to each service, a live traffic graph, each proxy's sync and configuration; and guided flows to add namespaces to the mesh, make mTLS strict, shift traffic to a canary, expose a service, allow access, and try faults that undo themselves.",
-  "homepage": "https://github.com/MalteJ/thatch-plugin-istio",
-  "repository": "https://github.com/MalteJ/thatch-plugin-istio",
+  "homepage": "https://github.com/thatch2000/thatch-plugin-istio",
+  "repository": "https://github.com/thatch2000/thatch-plugin-istio",
   "license": "Apache-2.0",
   "engines": {
     "thatch": ">=0.4.0"
